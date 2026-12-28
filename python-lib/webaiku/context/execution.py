@@ -36,7 +36,7 @@ class Execution(object):
             logger.warning("Path for web application folder is not found")
 
         logger.info(
-            f"Web application execution context initilized with path {self.__exec_path}"
+            f"Web application execution context initialized with path {self.__exec_path}"
         )
 
     @property
@@ -70,7 +70,7 @@ class Execution(object):
                 path_list.append(os.environ.get(self.dss_code_studio_project_lib_env_var))
             else:
                 raise WebaikuError(
-                    "Synchronization of project lib versionned is necessary for the code studio template"
+                    "Synchronization of project lib versioned is necessary for the code studio template"
                 )
         elif self.context == ExecutionContext.DATAIKU_DSS:
             paths = os.environ.get(self.dss_python_path_env_var)
@@ -95,7 +95,7 @@ class Execution(object):
                 for path in paths_splitted:
                     if path.endswith(plugin_target_directory):
                         # You may create a folder DATA_DIR/plugins/dev/<plugin id>/resource/ 
-                        # to hold resources useful fo your plugin, 
+                        # to hold resources useful for your plugin, 
                         # e.g. data files; this method returns the path of this folder.
                         # root path is then the parent of the resource folder
                         plugin_resource = os.getenv("DKU_CUSTOM_RESOURCE_FOLDER")

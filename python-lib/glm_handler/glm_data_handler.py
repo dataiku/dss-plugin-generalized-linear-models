@@ -6,7 +6,7 @@ from logging_assist.logging import logger
 
 class GlmDataHandler():
     def __init__(self):
-        logger.info("Initalising the GLM Data Handler")
+        logger.info("Initialising the GLM Data Handler")
     
     def weighted_qcut(values, weights, q, **kwargs):
         quantiles = np.linspace(0, 1, q + 1)
@@ -86,7 +86,7 @@ class GlmDataHandler():
         return grouped
     
     def calculate_weighted_aggregations(self, test_set, non_excluded_features, used_feature):
-        logger.info(f"caclulating weighted aggregation on {used_feature}")
+        logger.info(f"calculating weighted aggregation on {used_feature}")
         predicted_base = {feature: test_set.rename(columns={'base_' + feature: 'weighted_base'}).groupby([feature]).agg(
             {'weighted_target': 'sum',
              'weighted_predicted': 'sum',

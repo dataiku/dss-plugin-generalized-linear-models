@@ -24,7 +24,7 @@ def using_dataset(func: Callable):
         elif isinstance(dataset, str):
             dataset_ = self.project.get_dataset(dataset_name=dataset)
         else:
-            raise WebaikuError("Unknow dataset argument")
+            raise WebaikuError("Unknown dataset argument")
         return func(self, *args, dataset=dataset_, **kwargs)
 
     return inner
