@@ -282,7 +282,7 @@ class RelativitiesCalculator:
         return self._predict_from_df(sample_train_row)[0]
 
     def construct_relativities_df(self):
-        logger.info("constructing relativites DF")
+        logger.info("constructing relativities DF")
         rel_df = pd.DataFrame(columns=['feature', 'value', 'relativity'])
         for feature, values in self.relativities.items():
             for value, relativity in values.items():
@@ -290,7 +290,7 @@ class RelativitiesCalculator:
         return rel_df
     
     def construct_relativities_interaction_df(self):
-        logger.info("constructing relativites DF")
+        logger.info("constructing relativities DF")
         rel_df = pd.DataFrame(columns=['feature_1', 'feature_2', 'value_1', 'value_2', 'relativity'])
         for feature_1, features in self.relativities_interaction.items():
             for feature_2, values in features.items():

@@ -4,7 +4,7 @@
 
 This lib can be used to validate parameters in a custom form. We know that front validation is never enough
 and does not work in some cases in DSS (Webapps for example). Thus, you can create an object DkuConfig that
-behavies as a dict, and add parameters with checks.
+behaves as a dict, and add parameters with checks.
 
 The DkuConfig object also supports local vars. If you want to use a Dku App, the only way to get user settings is
 to use local vars. A good practice is to prefix these vars by the name of your plugin like that : 

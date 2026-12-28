@@ -29,7 +29,7 @@ class VisualMLModelTrainer(DataikuClientProject):
         if mltask_id and analysis_id:
             self.setup_using_existing_ml_task(mltask_id, analysis_id)
 
-        logger.info("Initalized a Visual ML training task successfully")
+        logger.info("Initialized a Visual ML training task successfully")
         if visual_ml_config:
             logger.debug(f"With config {self.visual_ml_config.log_configuration()}")
     
@@ -115,7 +115,7 @@ class VisualMLModelTrainer(DataikuClientProject):
         analysis_definition = analysis.set_definition(new_analysis_defintion)
     
     def create_initial_ml_task(self):
-        logger.info("Creating an Inital ML Task")
+        logger.info("Creating an Initial ML Task")
         target_variable = self.visual_ml_config.get_target_variable()
         self.mltask = self.project.create_prediction_ml_task(
                 input_dataset=self.visual_ml_config.input_dataset,
@@ -264,7 +264,7 @@ class VisualMLModelTrainer(DataikuClientProject):
         """
         Configures the variables for the ML task, setting the type of processing for each.
         """
-        logger.info("Setting the variables and preprocecssing for each variable")
+        logger.info("Setting the variables and preprocessing for each variable")
         
         self.set_sample_weight_variable()
         self.set_included_variables()
@@ -278,7 +278,7 @@ class VisualMLModelTrainer(DataikuClientProject):
         for feature in settings.get_raw().get('preprocessing').get('per_feature'):
             logger.info(f"Feature {feature} {settings.get_raw().get('preprocessing').get('per_feature').get(feature).get('role')} ")
         
-        logger.info("Successfully set the variables and preprocecssing for each variable") 
+        logger.info("Successfully set the variables and preprocessing for each variable") 
         
         return settings
     
@@ -292,7 +292,7 @@ class VisualMLModelTrainer(DataikuClientProject):
         feature_settings = settings.get_feature_preprocessing(target_variable)
         feature_settings['role'] = "TARGET"
         settings.save()
-        logger.info(f"Succesfully set the target variables to {target_variable} for model training")
+        logger.info(f"Successfully set the target variables to {target_variable} for model training")
         return
     
     def set_code_env_settings(self,code_env_string):

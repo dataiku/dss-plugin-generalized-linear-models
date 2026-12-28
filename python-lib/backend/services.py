@@ -185,7 +185,7 @@ class DataikuDataService:
         self.visual_ml_deployer = VisualMLModelDeployer()
     
     def train_model(self, request_json: dict):
-        current_app.logger.info(f"Initalising Model Training with request {request_json}")
+        current_app.logger.info(f"Initialising Model Training with request {request_json}")
         
         self.visual_ml_config = DKUVisualMLConfig()
         self.visual_ml_config.update_model_parameters(request_json)
@@ -213,7 +213,7 @@ class DataikuDataService:
         raise ValueError(f"Model training error: {error_message}")
     
     def deploy_model(self, request_json: dict):
-        current_app.logger.info(f"Initalising Model Deployment with request {request_json}")
+        current_app.logger.info(f"Initialising Model Deployment with request {request_json}")
     
         model_id = request_json['id']
         input_dataset = request_json['input_dataset']
@@ -238,7 +238,7 @@ class DataikuDataService:
         current_app.logger.info("Getting Latest ML task set up parameters")
         full_model_id = request_json["id"]
         
-        current_app.logger.info(f"Recieved request for latest params for: {full_model_id}")
+        current_app.logger.info(f"Received request for latest params for: {full_model_id}")
         
         model_retriver = VisualMLModelRetriver(full_model_id)
         setup_params = model_retriver.get_setup_params()
@@ -353,7 +353,7 @@ class DataikuDataService:
         
         relativities_df = relativities.copy()
         relativities_df.columns = ['variable', 'category', 'relativity']
-        current_app.logger.info(f"relativites are {relativities_df.head()}")
+        current_app.logger.info(f"relativities are {relativities_df.head()}")
         return relativities_df.to_dict('records')
     
     def get_variable_level_stats(self, request_json: dict):

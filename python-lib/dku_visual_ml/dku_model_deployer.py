@@ -57,7 +57,7 @@ class VisualMLModelDeployer(DataikuClientProject):
         version_mapping = {}
 
         if (saved_model == None) or saved_model == "None" :
-            logger.debug("Saved Model Not initalised, deployed models not retrieved")
+            logger.debug("Saved Model Not initialised, deployed models not retrieved")
             return version_mapping
         
         versions = saved_model.list_versions()

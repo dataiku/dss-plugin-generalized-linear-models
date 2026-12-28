@@ -7,7 +7,7 @@ class DKUVisualMLConfig:
     
     def __init__(self):#, analysis_name=None, input_dataset=None, policy=None, test_dataset=None, target_column=None, exposure_column=None):
         
-        logger.debug("Initalising a dku visual ML config with the existing web app settings")
+        logger.debug("Initialising a dku visual ML config with the existing web app settings")
         
         self.prediction_type = "REGRESSION"
         self.target_column = None
@@ -16,7 +16,7 @@ class DKUVisualMLConfig:
         self.offset_columns = []
         self.variables = {}
         self.interaction_variables = []
-        logger.debug("Successfully initalised a dku visual ML config with the existing web app settings")
+        logger.debug("Successfully initialised a dku visual ML config with the existing web app settings")
         self.log_configuration()
     
     def get_variable_by_role(self, role_name):
@@ -230,7 +230,7 @@ class DKUVisualMLConfig:
 
     def update_model_parameters(self, request_json):
         
-        logger.debug("Initalising DKUVisualMLConfig ")
+        logger.debug("Initialising DKUVisualMLConfig ")
         self.target_column = request_json.get('targetColumn') or request_json.get('target_column')
         self.exposure_column = request_json.get('exposureColumn') or request_json.get('exposure_column')
         self.sample_weight_column = request_json.get('sampleWeightColumn') or request_json.get('sample_weight_column')

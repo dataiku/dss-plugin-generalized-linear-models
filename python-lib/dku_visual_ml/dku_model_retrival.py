@@ -36,7 +36,7 @@ class VisualMLModelRetriver(DataikuClientProject):
         self.target_column = self.get_target_column() 
         self.predictor = self.get_predictor()
         self.get_used_features()
-        logger.info(f"Model retriever intialised for model ID {full_model_id}")
+        logger.info(f"Model retriever initialised for model ID {full_model_id}")
               
     def get_offset_columns(self):
         params = self.algo_settings.get('params', {}) if self.algo_settings else {}
@@ -363,7 +363,7 @@ class VisualMLModelRetriver(DataikuClientProject):
             features_dict[feature] = feature_dict
                     
                 
-        logger.info("Model retriever succesfully got features")    
+        logger.info("Model retriever successfully got features")    
         logger.debug(f"Features are:{features_dict}")
         return features_dict
     
