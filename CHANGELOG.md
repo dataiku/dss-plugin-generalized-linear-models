@@ -3,6 +3,7 @@
 ## Version 2.2.0 - Enhancement release - 2026-12-30
 
 - Added supported Python versions: 3.13, 3.14
+- Updated scipy, scikit-learn and glum packages
 
 ## [Version 2.1.3] - Bugfix Release - 2026-11
 
