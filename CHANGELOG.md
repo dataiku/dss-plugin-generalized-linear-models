@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 2.2.0 - Enhancement release - 2026-12-30
+
+- Added supported Python versions: 3.13, 3.14
+
 ## [Version 2.1.3] - Bugfix Release - 2026-11
 
 * Fix crash when the project contains an ML task without a target variable
