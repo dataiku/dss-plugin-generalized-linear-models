@@ -1,5 +1,11 @@
 # Changelog
 
+## Version 2.2.0 - Enhancement release - 2026-12-31
+
+- Added supported Python versions: 3.13, 3.14
+- Updated scipy, scikit-learn and glum packages
+- Pinned NumPy below 2 for Python 3.10 compatibility
+
 ## [Version 2.1.3] - Bugfix Release - 2026-11
 
 * Fix crash when the project contains an ML task without a target variable
